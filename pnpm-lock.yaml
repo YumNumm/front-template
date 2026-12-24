@@ -143,8 +143,8 @@ importers:
         specifier: ^0.45.2
         version: 0.45.2(@cloudflare/workers-types@5.20260812.1)(@prisma/client@5.22.0)(@types/pg@8.21.0)(better-sqlite3@12.11.1)(kysely@0.29.5)(pg@8.23.0)
       hono:
-        specifier: ^4.13.1
-        version: 4.13.5
+        specifier: ^5.0.0
+        version: 5.0.1
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260812.1
@@ -232,8 +232,8 @@ importers:
         specifier: workspace:*
         version: link:../../backend
       hono:
-        specifier: ^4.13.1
-        version: 4.13.5
+        specifier: ^5.0.0
+        version: 5.0.1
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260812.1
@@ -2582,9 +2582,9 @@ packages:
       crossws:
         optional: true
 
-  hono@4.13.5:
-    resolution: {integrity: sha512-O6+/eCYRkzzzy0rPWwKLiGBR1nFuUPZynnwjxN1MBA62NNqbT0wQEzQyK2gSO5yDIDB336sXQleAhOHrzlYyKw==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.1:
+    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
+    engines: {node: '>=22.12.0'}
 
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
@@ -5045,7 +5045,7 @@ snapshots:
       rou3: 0.8.1
       srvx: 0.11.22
 
-  hono@4.13.5: {}
+  hono@5.0.1: {}
 
   ieee754@1.2.1:
     optional: true
